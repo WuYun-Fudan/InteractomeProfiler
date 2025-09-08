@@ -4,7 +4,7 @@
 
 InteractomeProfiler is a user-friendly desktop application built with Python and PySimpleGUI, designed to streamline the analysis of proteomics data. It empowers researchers to perform dose-response and differential expression analyses, visualize results, and leverage local AI models (via Ollama) for generating insightful biological hypotheses without needing to write any code.
 
-![Screenshot of InteractomeProfiler GUI](C:\Users\Admin\Desktop\Subjects\Proteome for DTI\InteractomeProfiler\github\screenshot.png)  
+![Screenshot of InteractomeProfiler GUI](C:/Users/Admin/Desktop/Subjects/Proteome for DTI/InteractomeProfiler/github/screenshot.png)  
 *(Tip: Take a screenshot of your application and add it here for a great first impression!)*
 
 ---
