@@ -23,7 +23,7 @@ InteractomeProfiler is a user-friendly desktop application built with Python and
   - Create Venn diagrams to identify overlapping proteins between datasets.
   - Specifically label and analyze proteins of interest across different experiments.
 - **🤖 AI-Powered Interpretation**:
-  - Integrates with local LLMs via **Ollama** (e.g., Llama 3, Qwen2, Gemma).
+  - Integrates with local LLMs via **Ollama** (e.g., Llama3.1, Qwen3, Gemma3).
   - Automatically generates structured, in-depth biological analysis reports based on experimental data.
   - Utilizes Retrieval-Augmented Generation (RAG) to enrich prompts with context from public databases.
 - **🖥️ User-Friendly Interface**:
@@ -38,7 +38,7 @@ InteractomeProfiler is a user-friendly desktop application built with Python and
 ### Prerequisites
 
 - Windows 10/11
-- [Ollama](https://ollama.com/) installed and running with a desired model (e.g., `ollama pull qwen2:7b`).
+- [Ollama](https://ollama.com/) installed and running with a desired model (e.g., `ollama pull qwen3:4b`).
 - A local Conda installation for building from source.
 
 ### Installation (Packaged Executable)
