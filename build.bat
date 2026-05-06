@@ -46,6 +46,11 @@ if %errorlevel% neq 0 (
 )
 
 echo.
+
+echo.
+echo Step 2.5: Fixing setuptools for PyInstaller 5.x ...
+pip install "setuptools==65.5.0" --force-reinstall
+
 echo Step 3: Checking for UPX...
 set "UPX_DIR=%PROJECT_ROOT%\upx"
 if not exist "%UPX_DIR%\upx.exe" (
