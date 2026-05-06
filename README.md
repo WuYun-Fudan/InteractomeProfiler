@@ -8,31 +8,31 @@ InteractomeProfiler is a user-friendly desktop application built with Python and
 
 ---
 
-## ✨ Features
+## Features
 
-- **🧪 Dose-Response Analysis**:
+- **Dose-Response Analysis**:
   - Fit 4-parameter logistic (4PL) curves to dose-response data.
   - Automatically calculate EC50, R-squared, and other fitting parameters.
   - Generate and save high-quality plots for significant fits.
-- **📊 Differential Analysis**:
+- **Differential Analysis**:
   - Perform t-tests, Welch's test, or Mann-Whitney U tests.
   - Support for multiple hypothesis testing corrections (e.g., Benjamini-Hochberg).
   - Generate interactive Volcano plots to highlight significant proteins.
-- **🧬 Combined Analysis**:
+- **Combined Analysis**:
   - Create Venn diagrams to identify overlapping proteins between datasets.
   - Specifically label and analyze proteins of interest across different experiments.
-- **🤖 AI-Powered Interpretation**:
+- **AI-Powered Interpretation**:
   - Integrates with local LLMs via **Ollama** (e.g., Llama3.1, Qwen3, Gemma3).
   - Automatically generates structured, in-depth biological analysis reports based on experimental data.
   - Utilizes Retrieval-Augmented Generation (RAG) to enrich prompts with context from public databases.
-- **🖥️ User-Friendly Interface**:
+- **User-Friendly Interface**:
   - Simple, intuitive GUI that guides the user through the entire workflow.
   - No programming or command-line experience required.
   - Packaged as a single executable for easy distribution on Windows.
 
 ---
 
-## 🛠️ Getting Started
+## Getting Started
 
 ### Prerequisites
 
